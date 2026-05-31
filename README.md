@@ -1,65 +1,50 @@
 # 👋 Hi, I'm Abdijalil
-### DevOps Engineer 
+**DevOps Engineer | AWS • Linux • Bash • Docker • Terraform • CI/CD**
+Building and automating cloud infrastructure from the ground up
 
-<p align="left">
-  <img src="https://img.shields.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.shields.io/badge/GNU%20Bash-%234EAA25.svg?style=for-the-badge&logo=GNU%20Bash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
-</p>
 
-Building, automating, and scaling cloud infrastructure. Currently documenting my comprehensive cloud and infrastructure journey inside my central learning hub.
+## Tech Stack
+[![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=aws&logoColor=white)](#)
+[![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=fff)](#)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff)](#)
+[![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=fff)](#)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](#)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=fff)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](#)
+[![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=msazure&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff)](#)
 
----
 
-## 🚀 About Me
-I’m a DevOps Engineer focused on breaking down complex infrastructure into scalable, automated, and secure systems. I treat learning as a continuous pipeline—constantly building, breaking, and improving my implementation patterns across multiple cloud ecosystems.
+## About Me
 
-**What I'm focused on right now:**
-*   **Infrastructure as Code:** Building predictable cloud architecture with Terraform.
-*   **Containerization & Automation:** Packaging applications using Docker and driving workflows with automation scripting.
-*   **Linux & Core Systems:** Mastering internal systems, user management, and core networking protocols.
+I'm a DevOps Engineer focused on AWS, Linux, and automation. I build systems where reliability, security, and clean architecture are baked in from the start — not bolted on later.
 
----
+I enjoy:
+- turning messy manual processes into clean, automated workflows
+- designing infrastructure that's actually easy to operate and maintain
+- breaking things in labs so they don't break in production
 
-## 🛠️ The DevOps Learning Journey
-Most of my active engineering, architectural breakthroughs, and labs live inside my master tracking repository: **[devops-learning](https://github.com/abdijalilimam/devops-learning)**. Here is what is cooking inside it:
+Fun fact: I document everything. Not for show — writing things down is how I actually learn them.
 
-*   **`terraform/`** | Multi-AZ AWS EC2 deployment setups, structural VPC networking integrations, and troubleshooting workflows.
-*   **`aws/`** | Deep-dives into AWS global infrastructures, VPC custom architectures, and resource tracking.
-*   **`Docker/`** | Containerizing application stacks and designing reproducible environments.
-*   **`Linux/` & `scripting/`** | Automating operational toil with advanced Bash scripting and system configurations.
-*   **`network/`** | Analyzing subnet distribution patterns, routing paths, and architectural boundaries.
 
----
 
-## 📂 Featured Portfolios & Legacy Projects
+## Recent Project
+- [devops-learning](https://github.com/abdijalilimam/devops-learning) — My central hub for everything I'm actively building, breaking, and figuring out across AWS, Terraform, Docker, Linux, and more.
 
-### 📟 Core Infrastructure & Scripting
-*   **[bash-learning](https://github.com/abdijalilimam/bash-learning)** & **[mypylab](https://github.com/abdijalilimam/mypylab)**: Pure automation labs focusing on Shell and Python scripting to optimize operational engineering tasks.
-*   **[Networking](https://github.com/abdijalilimam/Networking)**: Labs dealing with physical and logical networking, focusing heavily on EC2 instances, NGINX installations, and explicit DNS configurations.
 
-### ☁️ Microsoft Azure Ecosystem
-*   **[azure-network-protocols](https://github.com/abdijalilimam/azure-network-protocols)**: Architectural setups exploring Network Security Groups (NSGs) and deep-diving into live protocol inspection.
-*   **[ostickets-ad](https://github.com/abdijalilimam/ostickets-ad)**: Provisioning and configuring an on-premises Active Directory environment natively inside Azure virtual machines.
 
-### 🎫 System Administrations (osTicket Ecosystem)
-A collection of end-to-end setups implementing help desk environments from infrastructure dependencies to operational life cycles.
-*   **[osTicket-Prereqs](https://github.com/abdijalilimam/osTicket-Prereqs)** & **[osticket-post](https://github.com/abdijalilimam/osticket-post)**: Configuring system prerequisites, database relationships, and post-installation web configurations.
-*   **[ticket-lifecycle](https://github.com/abdijalilimam/ticket-lifecycle)**: A live-case analysis detailing the routing, ownership SLA, and complete tracking flow of corporate ticketing infrastructure.
+## Featured Projects
+- [devops-learning](https://github.com/abdijalilimam/devops-learning) — Hands-on labs across Terraform, Docker, AWS, Linux, and scripting. Multi-AZ EC2 deployments, VPC architecture, Bash automation, and more — organized by domain, built in public.
+- [azure-network-protocols](https://github.com/abdijalilimam/azure-network-protocols) — NSG configurations and live protocol inspection inside Azure. Built to understand how traffic actually moves through a network.
+- [ticket-lifecycle](https://github.com/abdijalilimam/ticket-lifecycle) — End-to-end help desk environment covering routing, SLA ownership, and ticket tracking — from infrastructure setup to operational workflows.
 
----
 
-## 🌐 Let's Connect
-*   **GitHub:** [abdijalilimam](https://github.com/abdijalilimam)
+## Let's Connect
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/abdijalilimam)
 
----
 
-## ⚠️ Final Note
-Never run this in production:
-
-```bash
-sudo rm -rf /
+> ⚠️ Never run this in production:
+> ```
+> sudo rm -rf /
+> ```
+> …but if you already know why — we'll probably get along just fine 😄
