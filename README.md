@@ -29,14 +29,15 @@ Fun fact: I document everything. Not for show — writing things down is how I a
 
 
 ## Recent Project
-- [devops-learning](https://github.com/abdijalilimam/devops-learning) — My central hub for everything I'm actively building, breaking, and figuring out across AWS, Terraform, Docker, Linux, and more.
+- [ECS](https://github.com/abdijalilimam/it-tools-ecs) — A production deployment of [it-tools](https://github.com/CorentinTh/it-tools) a handy collection of developer utilities. containerised with Docker and deployed to AWS ECS Fargate using Terraform, with a fully automated CI/CD pipeline via GitHub Actions.
 
 
 
 ## Featured Projects
-- [devops-learning](https://github.com/abdijalilimam/devops-learning) — Hands-on labs across Terraform, Docker, AWS, Linux, and scripting. Multi-AZ EC2 deployments, VPC architecture, Bash automation, and more — organized by domain, built in public.
+- [devops](https://github.com/abdijalilimam/Dev) — Hands-on labs across Terraform, Docker, AWS, Linux, and scripting. Multi-AZ EC2 deployments, VPC architecture, Bash automation, and more — organized by domain, built in public.
+- [cloud-networking](https://github.com/abdijalilimam/Dev/tree/main/network) - Deployment of a web server using NGINX on an AWS EC2 instance and exposing it to the internet using DNS.
 - [azure-network-protocols](https://github.com/abdijalilimam/azure-network-protocols) — NSG configurations and live protocol inspection inside Azure. Built to understand how traffic actually moves through a network.
-- [ticket-lifecycle](https://github.com/abdijalilimam/ticket-lifecycle) — End-to-end help desk environment covering routing, SLA ownership, and ticket tracking — from infrastructure setup to operational workflows.
+
 
 
 ## Let's Connect
