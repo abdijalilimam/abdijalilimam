@@ -1,26 +1,28 @@
-# 👋 Hi, I'm Abdijalil
-**DevOps Engineer** — building and automating cloud infrastructure from the ground up.
+<h1 align="center">👋 Hi, I'm Abdijalil</h1>
 
-## Tech Stack
+<p align="center"><b>DevOps Engineer</b> — building and automating cloud infrastructure from the ground up.</p>
+
+<h2 align="center">Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=linux,bash,py,git,aws,azure,terraform,docker,kubernetes,githubactions,prometheus,grafana" />
 </p>
 
+<h2 align="center">About Me</h2>
 
-## About Me
+<p align="center">
+  DevOps Engineer passionate about cloud infrastructure, automation, and open-source technologies. Building reliable systems and exploring the tools shaping modern infrastructure.
+</p>
 
-DevOps Engineer passionate about cloud infrastructure, automation, and open-source technologies. Building reliable systems and exploring the tools shaping modern infrastructure.
+<h2 align="center">Featured Projects</h2>
 
+<p align="center">
+  <a href="https://github.com/abdijalilimam/memos-eks">EKS</a>: A notes app and database on Amazon EKS, built with Terraform and ArgoCD, with automated CI/CD, HTTPS and monitoring.<br><br>
+  <a href="https://github.com/abdijalilimam/it-tools-ecs">ECS</a>: Developer tools app on AWS ECS Fargate, built with Terraform and deployed by GitHub Actions.<br><br>
+  <a href="https://github.com/abdijalilimam/it-tools-azure">Azure</a>: The ECS project rebuilt on Azure Container Apps, with Terraform, GitHub Actions and secure OIDC sign-in.
+</p>
 
-## Featured Projects
-
-- [EKS](https://github.com/abdijalilimam/memos-eks): A notes app and database on Amazon EKS, built with Terraform and ArgoCD, with automated CI/CD, HTTPS and monitoring.
-- [ECS](https://github.com/abdijalilimam/it-tools-ecs): Developer tools app on AWS ECS Fargate, built with Terraform and deployed by GitHub Actions.
-- [Azure](https://github.com/abdijalilimam/it-tools-azure): The ECS project rebuilt on Azure Container Apps, with Terraform, GitHub Actions and secure OIDC sign-in.
-
-
-## Let's Connect
+<h2 align="center">Let's Connect</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdijalilimam">
