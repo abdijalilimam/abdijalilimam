@@ -1,26 +1,16 @@
 # 👋 Hi, I'm Abdijalil
-**DevOps Engineer | AWS • Linux • Bash • Docker • Terraform • CI/CD**
-Building and automating cloud infrastructure from the ground up
-
+**DevOps Engineer** — building and automating cloud infrastructure from the ground up.
 
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,py,git,aws,terraform,docker,kubernetes,githubactions,prometheus,grafana" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,py,git,aws,azure,terraform,docker,kubernetes,githubactions,prometheus,grafana" />
 </p>
 
 
 ## About Me
 
-I'm a DevOps Engineer focused on AWS, Linux, and automation. I build systems where reliability, security, and clean architecture are baked in from the start — not bolted on later.
-
-I enjoy:
-- turning messy manual processes into clean, automated workflows
-- designing infrastructure that's actually easy to operate and maintain
-- breaking things in labs so they don't break in production
-
-Fun fact: I document everything. Not for show — writing things down is how I actually learn them.
-
+DevOps Engineer passionate about cloud infrastructure, automation, and open-source technologies. Building reliable systems and exploring the tools shaping modern infrastructure.
 
 
 ## Recent Projects
@@ -28,20 +18,17 @@ Fun fact: I document everything. Not for show — writing things down is how I a
 - [ECS](https://github.com/abdijalilimam/it-tools-ecs) — A production deployment of [it-tools](https://github.com/CorentinTh/it-tools) a handy collection of developer utilities. containerised with Docker and deployed to AWS ECS Fargate using Terraform, with a fully automated CI/CD pipeline via GitHub Actions.
 
 
-
 ## Featured Projects
-- [devops](https://github.com/abdijalilimam/Dev) — Hands-on labs across Terraform, Docker, AWS, Linux, and scripting. Multi-AZ EC2 deployments, VPC architecture, Bash automation, and more — organized by domain, built in public.
-- [cloud-networking](https://github.com/abdijalilimam/Dev/tree/main/network) - Deployment of a web server using NGINX on an AWS EC2 instance and exposing it to the internet using DNS.
-- [azure-network-protocols](https://github.com/abdijalilimam/azure-network-protocols) — NSG configurations and live protocol inspection inside Azure. Built to understand how traffic actually moves through a network.
+
+- [EKS](https://github.com/abdijalilimam/memos-eks): A notes app and database on Amazon EKS, built with Terraform and ArgoCD, with automated CI/CD, HTTPS and monitoring.
+- [ECS](https://github.com/abdijalilimam/it-tools-ecs): Developer tools app on AWS ECS Fargate, built with Terraform and deployed by GitHub Actions.
+- [Azure](https://github.com/abdijalilimam/it-tools-azure): The ECS project rebuilt on Azure Container Apps, with Terraform, GitHub Actions and secure OIDC sign-in.
 
 
 
 ## Let's Connect
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/abdijalilimam)
 
-
-> ⚠️ Never run this in production:
-> ```
-> sudo rm -rf /
-> ```
-> …but if you already know why — we'll probably get along just fine 😄
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abdijalilimam&label=Profile%20views&color=brightgreen&style=flat" alt="Profile views" />
+</p>
