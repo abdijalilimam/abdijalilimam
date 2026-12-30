@@ -16,11 +16,9 @@
 
 <h2 align="center">Featured Projects</h2>
 
-<p align="center">
-  <a href="https://github.com/abdijalilimam/memos-eks">EKS</a>: A notes app and database on Amazon EKS, built with Terraform and ArgoCD, with automated CI/CD, HTTPS and monitoring.<br><br>
-  <a href="https://github.com/abdijalilimam/it-tools-ecs">ECS</a>: Developer tools app on AWS ECS Fargate, built with Terraform and deployed by GitHub Actions.<br><br>
-  <a href="https://github.com/abdijalilimam/it-tools-azure">Azure</a>: The ECS project rebuilt on Azure Container Apps, with Terraform, GitHub Actions and secure OIDC sign-in.
-</p>
+- [EKS](https://github.com/abdijalilimam/memos-eks): A notes app and database on Amazon EKS, built with Terraform and ArgoCD, with automated CI/CD, HTTPS and monitoring.
+- [ECS](https://github.com/abdijalilimam/it-tools-ecs): Developer tools app on AWS ECS Fargate, built with Terraform and deployed by GitHub Actions.
+- [Azure](https://github.com/abdijalilimam/it-tools-azure): The ECS project rebuilt on Azure Container Apps, with Terraform, GitHub Actions and secure OIDC sign-in.
 
 <h2 align="center">Let's Connect</h2>
 
