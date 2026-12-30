@@ -29,6 +29,7 @@ Fun fact: I document everything. Not for show — writing things down is how I a
 
 
 ## Recent Project
+- [EKS](https://github.com/abdijalilimam/memos-eks) — A production deployment of [memos](https://github.com/usememos/memos), an open-source notes app, with a Postgres database. Containerised with Docker and deployed to Amazon EKS using Terraform and ArgoCD (GitOps), with automatic HTTPS, monitoring, and a fully automated CI/CD pipeline via GitHub Actions.
 - [ECS](https://github.com/abdijalilimam/it-tools-ecs) — A production deployment of [it-tools](https://github.com/CorentinTh/it-tools) a handy collection of developer utilities. containerised with Docker and deployed to AWS ECS Fargate using Terraform, with a fully automated CI/CD pipeline via GitHub Actions.
 
 
